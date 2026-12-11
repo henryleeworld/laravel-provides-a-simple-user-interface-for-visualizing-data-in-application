@@ -1,4 +1,4 @@
-# Laravel 11 提供簡單的使用者介面將資料視覺化
+# Laravel 12 提供簡單的使用者介面將資料視覺化
 
 引入 chartello 的 chartello 套件來擴增提供簡單的使用者介面將資料視覺化，通過觀察數字、統計數據加以轉換獲得清晰的結論並不是一件容易的事。
 
@@ -19,6 +19,14 @@ $ php artisan key:generate
 - 執行 __Artisan__ 指令的 __migrate__ 來執行所有未完成的遷移。
 ```sh
 $ php artisan migrate
+```
+- 執行安裝 Vite 和 Laravel 擴充套件引用的依賴項目。
+```sh
+$ npm install
+```
+- 執行正式環境版本化資源管道並編譯。
+```sh
+$ npm run build
 ```
 - 在瀏覽器中輸入已定義的路由 URL 來訪問，例如：http://127.0.0.1:8000。
 - 你可以經由 `/chartello` 來進行視覺化資料。
